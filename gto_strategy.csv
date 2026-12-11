@@ -1,0 +1,8 @@
+player,hand,decision_node,action_1_name,action_1_pct,action_2_name,action_2_pct,expected_value
+IP,Ad4c,facing_bet,Fold,42.63,Call,57.37,-21.66
+IP,KcJd,facing_bet,Fold,41.78,Call,58.22,-21.66
+IP,QhJs,facing_bet,Fold,42.54,Call,57.46,-21.66
+OOP,8d7d,root,Check,100.0,Bet,0.0,-50.0
+OOP,9s3c,root,Check,0.0,Bet,100.0,93.5
+OOP,JhTh,root,Check,13.69,Bet,86.31,-50.03
+OOP,KhQd,root,Check,0.01,Bet,99.99,93.18

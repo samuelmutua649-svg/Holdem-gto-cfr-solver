@@ -1,0 +1,84 @@
+{
+  "game": "Texas Hold'em River Subgame",
+  "board": [
+    "Ks",
+    "9d",
+    "9c",
+    "4h",
+    "2s"
+  ],
+  "pot_size": 100.0,
+  "bet_size": 75.0,
+  "strategies": [
+    {
+      "player": "IP",
+      "hand": "Ad4c",
+      "decision_node": "facing_bet",
+      "action_1_name": "Fold",
+      "action_1_pct": 42.63,
+      "action_2_name": "Call",
+      "action_2_pct": 57.37,
+      "expected_value": -21.66
+    },
+    {
+      "player": "IP",
+      "hand": "KcJd",
+      "decision_node": "facing_bet",
+      "action_1_name": "Fold",
+      "action_1_pct": 41.78,
+      "action_2_name": "Call",
+      "action_2_pct": 58.22,
+      "expected_value": -21.66
+    },
+    {
+      "player": "IP",
+      "hand": "QhJs",
+      "decision_node": "facing_bet",
+      "action_1_name": "Fold",
+      "action_1_pct": 42.54,
+      "action_2_name": "Call",
+      "action_2_pct": 57.46,
+      "expected_value": -21.66
+    },
+    {
+      "player": "OOP",
+      "hand": "8d7d",
+      "decision_node": "root",
+      "action_1_name": "Check",
+      "action_1_pct": 100.0,
+      "action_2_name": "Bet",
+      "action_2_pct": 0.0,
+      "expected_value": -50.0
+    },
+    {
+      "player": "OOP",
+      "hand": "9s3c",
+      "decision_node": "root",
+      "action_1_name": "Check",
+      "action_1_pct": 0.0,
+      "action_2_name": "Bet",
+      "action_2_pct": 100.0,
+      "expected_value": 93.5
+    },
+    {
+      "player": "OOP",
+      "hand": "JhTh",
+      "decision_node": "root",
+      "action_1_name": "Check",
+      "action_1_pct": 13.69,
+      "action_2_name": "Bet",
+      "action_2_pct": 86.31,
+      "expected_value": -50.03
+    },
+    {
+      "player": "OOP",
+      "hand": "KhQd",
+      "decision_node": "root",
+      "action_1_name": "Check",
+      "action_1_pct": 0.01,
+      "action_2_name": "Bet",
+      "action_2_pct": 99.99,
+      "expected_value": 93.18
+    }
+  ]
+}
